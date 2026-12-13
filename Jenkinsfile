@@ -1,10 +1,14 @@
 pipeline {
     agent any
 
+    tools {
+        nodejs 'NodeJS-22'
+    }
+
     stages {
         stage('Checkout') {
             steps {
-                git url: 'https://github.com/jesus315450buckets/jenkins-demo-app.git', branch: 'main'
+                checkout scm
             }
         }
 
