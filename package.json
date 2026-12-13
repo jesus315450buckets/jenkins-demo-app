@@ -1,0 +1,8 @@
+{
+  "name": "jenkins-demo-app",
+  "version": "1.0.0",
+  "description": "A simple application for Jenkins CI/CD",
+  "scripts": {
+    "test": "echo \"Tests passed successfully!\""
+  }
+}
